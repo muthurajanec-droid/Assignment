@@ -9,7 +9,6 @@ QUESTION NUMBER : 12
 *******************************************************************************/
 #include <stdio.h>
 #include <string.h>
-//#include <math.h>
 
 int main()
 {
